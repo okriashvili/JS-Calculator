@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <form action="" id="myCalculator">
+            <input class="display" id="value" type="text">
+
+            <div class="wrapper">
+                <button class="btn number" type="button" onclick="one()"> 1 </button>
+                <button class="btn number" type="button" onclick="two()"> 2 </button>
+                <button class="btn number" type="button" onclick="three()"> 3 </button>
+                <button class="btn operator" type="button" onclick="devide() "> / </button>
+               
+                <button class="btn number" type="button" onclick="four()"> 4 </button>
+                <button class="btn number" type="button" onclick="five()"> 5 </button>
+                <button class="btn number" type="button" onclick="six()"> 6 </button>
+                <button class="btn operator" type="button" onclick="multiply() "> * </button>
+
+                <button class="btn number" type="button" onclick="seven()"> 7 </button>
+                <button class="btn number" type="button" onclick="eight()"> 8 </button>
+                <button class="btn number" type="button" onclick="nine()"> 9 </button>
+                <button class="btn operator" type="button" onclick="subtract() "> - </button>
+
+                <button class="btn number" type="button" onclick="zero()"> 0 </button>
+                <button class="btn number coma" type="button" onclick="point()"> . </button>
+
+                <button class="btn number" type="button" onclick="percentMul()"> % </button>        
+                <button class="btn operator" type="button" onclick="add() "> + </button>
+        
+                <button class="btn equals bgyellow" type="button" onclick="result()"> = </button>
+                <button class="btn clear bgyellow" type="button" onclick="clearInput()"> C </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
